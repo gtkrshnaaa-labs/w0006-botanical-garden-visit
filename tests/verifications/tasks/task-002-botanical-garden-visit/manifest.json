@@ -26,16 +26,16 @@
     "title": "Fernhouse Botanical Garden complete site from PRD",
     "summary": "Design stock botanical garden guide scaffold with plants encyclopedia, seasonal trails, calendar, and visit page.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T10:12:06.926909Z",
-    "sealed_at": "2026-12-16T10:12:06.926909Z"
+    "revision": 2,
+    "created_at": "2026-12-16T11:45:43.900777Z",
+    "sealed_at": "2026-12-16T11:45:43.900777Z"
   },
   "project": {
     "name": "Fernhouse Botanical Garden",
     "path": "w0006-botanical-garden-visit",
     "branch": "devv",
-    "commit": "8cc79a67fb99d595fc1b8c07ed9058675b171ddd",
-    "task_file": "tasks/002-implement-site-from-prd.md"
+    "commit": "852ca483d895adecd55dd900d1ffeb5fed6655f9",
+    "task_file": "tasks/003-unique-original-redesign.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "32e6e44c00b266e897bfbc7ef0880737034aacdc2eabbda010e5e2e4c8b2e265",
-      "bytes": 220940
+      "sha256": "4259e140f2230bd26f0fb0d91b090aee687c8c99de4a2149983a074b37147cca",
+      "bytes": 237688
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e8f1fde22c669a4bc5b08f01233783cf54e4d5a3623c0fec06677fb5947aad70",
-      "bytes": 168349
+      "sha256": "460cdd084f7a28166405d91f7749057434527b828ea3fcb9c90577318d80b630",
+      "bytes": 175223
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/plants.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "55f9e0c3ac3487797c2a91d47205d27a1fb87dfd1d7ce68d85fda82a8a34b898",
-      "bytes": 211547
+      "sha256": "0f0fda0f4ce574d845d07d23d7d678610ead5ccf2febdfdd0e907f4e210c0fe8",
+      "bytes": 224719
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/plants.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "96a21ffc5af788417350ab7ce1e0daa5654759b87a8eaa707fc0a93b59ab90ec",
-      "bytes": 182367
+      "sha256": "56ffd7727993338bc029869dda52f20abcb34d6d8306eef8608908e28227418d",
+      "bytes": 176963
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/plants.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9d5694d9f79164e742dd7e18de0691435ee72f456ac41c1e839e5484319aea5f",
-      "bytes": 97607
+      "sha256": "cb1ceb63cfce6aa3481eb0fc0a9a840385513d4002cd78a6a479aa48298c00d8",
+      "bytes": 98313
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/plants.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "241956fd47cd757058da2022223d98f0effaee13fc0985bfaccdfd0569433212",
-      "bytes": 97090
+      "sha256": "67c7f300121343aff8ef8115c80341e57ba2e67d25058e9c33a77cf97d615c8d",
+      "bytes": 98276
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/plants.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "462adcaeee289886a59b4198d4f553a26d7ce704faa9fcbdd78502e0d0e4ab8d",
-      "bytes": 92568
+      "sha256": "302e7492b7cf1ea7e770445df22acea12d141c4088304d4ec14a1235e178eebf",
+      "bytes": 90800
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/plants.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "019c6ccc68656b90a141d7c4a68147aeff8c8d6d5d1ed485d64c3e60aefa170b",
-      "bytes": 60619
+      "sha256": "e83111c1a4709451a1add7528e5e72edb57642cac47b4b41d2525178149ea30c",
+      "bytes": 53320
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/plants.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e71065a5fb1f256886cd7542dcba24b26b9ab44324f68dafd45a12cdcb810304",
-      "bytes": 47030
+      "sha256": "88237027e835284bae221a57100c16f2a1deffb1704d01f978b6bae4fc23d500",
+      "bytes": 46292
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/plants.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1870bacd7fa7ceeb93c73ae0e637eb31fbe685a622d026242764d6166f1afea3",
-      "bytes": 46278
+      "sha256": "92d7ed00e70455a573257954b977f261ba51558df7888d4cec617147d59325e7",
+      "bytes": 44200
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/plants.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b346c4e801aa1d02416c8723a223764fe3ea25798f3d8a41a6641836299f24cf",
-      "bytes": 213896
+      "sha256": "f9e81222a9bff1fae7d2dfc9513bc8e3f1b2c5cf2c1dc85559dd1cea5f4b8b80",
+      "bytes": 229978
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/plants/fernhouse-fern.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a7f0a2ec553a36842854b225abdbb40fbf8cb49cfeb39e2d3c99c16673fb5452",
-      "bytes": 196859
+      "sha256": "2e39d2905fe0e8e71e0839712026d8021bd71a78c9ea8abb86abdc79a9753340",
+      "bytes": 201105
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/plants/fernhouse-fern.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b30124d8b704cb17a0fe69f29033f712ef1169bfb8a6e21710cde0ebbe7f9291",
-      "bytes": 160554
+      "sha256": "26b82656ef9cfcd9e99475c12bee9a43abd512d671f2305b5484860e595e16b2",
+      "bytes": 160934
     },
     {
       "id": "trails-desktop",
       "file": "14-trails-desktop.jpg",
-      "relativePath": "screenshots/run-001/14-trails-desktop.jpg",
+      "relativePath": "screenshots/run-002/14-trails-desktop.jpg",
       "state": "desktop",
       "page": "/pages/trails.html",
       "feature": "trails",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "3b859c948c5bce499950d7339ba49769a90c30d414abb1f5172cb38da9e80375",
-      "bytes": 131189
+      "sha256": "bb16664ecf625d27316a8e4f54cf6d895ab0d64b69788762b8e003fb8c6ef8ef",
+      "bytes": 139416
     },
     {
       "id": "calendar-desktop",
       "file": "15-calendar-desktop.jpg",
-      "relativePath": "screenshots/run-001/15-calendar-desktop.jpg",
+      "relativePath": "screenshots/run-002/15-calendar-desktop.jpg",
       "state": "desktop",
       "page": "/pages/calendar.html",
       "feature": "calendar",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4d037450c6c4bd87ef528589bdbf4efc53489d552632387f59723f76cd9b8171",
-      "bytes": 123620
+      "sha256": "dec0dca8c207dab6c2989d74e21ff31256b5b69a7a849b6233f0ff7ab07d489c",
+      "bytes": 134009
     },
     {
       "id": "visit-desktop",
       "file": "16-visit-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-visit-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -390,20 +390,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "30b7448d70ca36984d6f77d43296ddce160947e0f4579f3d511020353535b29b",
-      "bytes": 132942
+      "sha256": "e3bfdd859b5eb1bdf6933ddc5aa5a085bd6e9b51107c4d126394b959df64ae2b",
+      "bytes": 136531
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T10:12:06.926909Z",
-    "markdownSha256": "d3bade05a2c2291bc8c159ed5c15b836a18325caae8ffec5c00b8985f6f7853f",
-    "pdfSha256": "c35cf2ce2cb07fd6753479f49d9441107db388abfeb1632fe362cfb511aba020",
-    "seal": "ca74e60a53c295b63442b203d3691605bea95d5c2842705a3ef801c62999c854"
+    "runAt": "2026-12-16T11:45:43.900777Z",
+    "markdownSha256": "7035ec331ab337981f427779d111cb3237ca06608a97558a448d286be5b82829",
+    "pdfSha256": "3e4a73bf99109ac0fd8733518b52b68c8d6d354416f1c7222ebc604a77611131",
+    "seal": "2ccdab7d14b24dda8a1c7c2c4d8bb5b869ddb54a4d6045b77d832ba97a6b4358"
   },
   "summary": {
     "total": 16,
@@ -422,11 +422,19 @@
       "runId": "run-001",
       "date": "2026-12-16T10:12:06.926909Z",
       "summary": "Initial sealed verification package with 16 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T11:45:43.900777Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 16 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "ca74e60a53c295b63442b203d3691605bea95d5c2842705a3ef801c62999c854",
+    "digest": "2ccdab7d14b24dda8a1c7c2c4d8bb5b869ddb54a4d6045b77d832ba97a6b4358",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
