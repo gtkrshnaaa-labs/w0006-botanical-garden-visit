@@ -1,0 +1,10 @@
+{
+  "name": "w0006-botanical-garden-visit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Design stock botanical garden guide scaffold with plants encyclopedia, seasonal trails, calendar, and visit page.",
+  "scripts": {
+    "serve": "python3 -m http.server 4315 --bind 127.0.0.1"
+  },
+  "author": "gtkrshnaaa"
+}
