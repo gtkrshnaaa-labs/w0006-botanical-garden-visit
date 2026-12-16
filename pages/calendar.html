@@ -17,9 +17,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="calendar">
+  <body data-page="calendar" data-nav="calendar">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
@@ -27,48 +31,46 @@
       <section class="page-hero">
         <p class="eyebrow">What is blooming</p>
         <h1>Seasonal highlights and garden events.</h1>
-        <p class="lede">Calendar template for monthly bloom notes, workshops, and guided walks.</p>
+        <p class="lede">Our weekly note of what is looking good, plus guided walks and family mornings.</p>
       </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
-          </div>
+      <section class="section info-section" aria-label="Calendar">
+        <div class="info-block">
+          <h2>This month</h2>
+          <p>Early winter brings the glasshouse orchids and the last red maple leaves. Outdoor borders are quiet and the paths are especially calm.</p>
+          <div class="info-cards"><article class="info-card"><h3>Orchid Fan</h3><p>Opening pale blossoms on the glasshouse wall.</p></article><article class="info-card"><h3>Japanese Maple</h3><p>Last leaves holding deep red at the woodland edge.</p></article><article class="info-card"><h3>Fern House</h3><p>Fresh new fronds on the shaded north bench.</p></article></div>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Monthly highlights</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Event list</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Season filter</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+        <div class="info-block">
+          <h2>Upcoming events</h2>
+          <p>Drop-in talks and guided walks are included with garden entry.</p>
+          <ul class="info-list"><li>Saturday 09:30: Glasshouse morning walk</li><li>Sunday 14:00: Family seed planting</li><li>Last Friday 10:00: Seasonal garden team walk</li></ul>
         </div>
-      </section>
-
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+        <div class="info-block">
+          <h2>Weekly bloom notes</h2>
+          <p>The garden team updates the bloom board at the gate every Friday. Ask at the desk if you are looking for a particular plant.</p>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>

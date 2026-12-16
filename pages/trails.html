@@ -17,9 +17,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="trails">
+  <body data-page="trails" data-nav="trails">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
@@ -27,48 +31,47 @@
       <section class="page-hero">
         <p class="eyebrow">Seasonal walks</p>
         <h1>Three walks through the garden.</h1>
-        <p class="lede">Trail template for route length, accessibility notes, highlights, and seasonal changes.</p>
+        <p class="lede">Each walk takes between twenty and fifty minutes. Paths are gravel with benches at regular intervals.</p>
       </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
-          </div>
+      <section class="section info-section" aria-label="Trails">
+        <div class="info-block">
+          <h2>Glasshouse loop</h2>
+          <p>A short indoor route through tropical, arid, and fern houses. Step-free with wide doors.</p>
+          <div class="info-cards"><article class="info-card"><h3>Length</h3><p>0.6 km, about 20 minutes</p></article><article class="info-card"><h3>Access</h3><p>Step-free, wide doors, benches inside</p></article><article class="info-card"><h3>Highlights</h3><p>Orchid Fan, Fernhouse Fern, Giant Waterlily</p></article></div>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Trail cards</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Accessibility notes</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Highlight list</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+        <div class="info-block">
+          <h2>Woodland and meadow</h2>
+          <p>A gentle outdoor loop through the shade beds and up to the sunny terrace.</p>
+          <div class="info-cards"><article class="info-card"><h3>Length</h3><p>1.4 km, about 35 minutes</p></article><article class="info-card"><h3>Access</h3><p>Gravel path with a gentle slope to the terrace</p></article><article class="info-card"><h3>Highlights</h3><p>Japanese Maple, Mountain Sage, The Old Olive</p></article></div>
         </div>
-      </section>
-
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+        <div class="info-block">
+          <h2>South gate long walk</h2>
+          <p>The longest loop around the coastal border and back through the courtyard.</p>
+          <div class="info-cards"><article class="info-card"><h3>Length</h3><p>2.1 km, about 50 minutes</p></article><article class="info-card"><h3>Access</h3><p>One short set of steps near the south gate</p></article><article class="info-card"><h3>Highlights</h3><p>Blue Agapanthus, sunny borders, courtyard benches</p></article></div>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>

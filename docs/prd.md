@@ -3,7 +3,7 @@
 - Repository: `w0006-botanical-garden-visit`
 - Concept: Botanical garden visitor guide
 - Owner: gtkrshnaaa
-- Status: Scaffold template
+- Status: Implemented (v1)
 - Design direction: Soft sage organic
 
 ## 1. Product Summary
@@ -69,3 +69,6 @@ Soft sage organic theme on a warm bone canvas with sage accents, Fraunces displa
 
 ## 13. Scaffold Status
 The repository includes this PRD, themed shell, placeholder routes, Docker config, and lifecycle scripts. Plant data, content, interactions, and tests come later.
+
+## 14. Implementation Status
+All PRD routes, data models, interactions, Three.js item renders, automated Playwright checks, and verification evidence are implemented in v1.
