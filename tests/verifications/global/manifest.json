@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-16T10:12:07.914887Z",
+  "project": "Fernhouse Botanical Garden",
+  "packages": [
+    {
+      "id": "task-002-botanical-garden-visit",
+      "path": "tasks/task-002-botanical-garden-visit",
+      "revision": 1,
+      "score": 100,
+      "evidence": "16/16",
+      "seal": "ca74e60a53c295b63442b203d3691605bea95d5c2842705a3ef801c62999c854"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 16,
+    "tests_passed": 11,
+    "tests_total": 11,
+    "accessibility_violations": 0
+  },
+  "seal": "61449c7c258dbd1c17cda9a3e6d8ba77f82df19d46e87e10883e1575c52b535c"
+}
