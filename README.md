@@ -105,4 +105,5 @@ w0006-botanical-garden-visit/
 
 ## Design Direction
 
-Soft sage organic: canvas `#fbfbfa`, accent `#4a6f47`, primary button `#252724`. Display headings use `'Fraunces', Georgia, 'Times New Roman', serif` and interface copy uses `'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`.
+Organic botanical field guide: leaf-shaped blob imagery with dashed rings, rounded centered cards, pill filters, soft leaf panels, rounded prose stages, and garden-note drawer. Bespoke stylesheet: `src/styles/site.css`.
+
